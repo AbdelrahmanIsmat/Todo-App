@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <title>Todo app</title>
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <main class="App">
+      <header class="bg-header"></header>
+      <header class="header">
+        <h1 class="header__title">TODO</h1>
+        <div class="theme-toggle">
+          <input id="theme" name="theme" type="checkbox" tapindex="0" />
+          <label id="themeT" for="theme"></label>
+        </div>
+      </header>
+      <div class="content">
+        <div class="AddTask">
+          <span class="checkmarks"></span>
+          <input
+            class="AddTask__input"
+            type="text"
+            required
+            placeholder="Create a new todo..."
+          />
+        </div>
+        <div class="TaskList"></div>
+      </div>
+      <div class="bottom">
+        <div class="bottom__leftItem">
+          <span class="bottom__count"></span> items left
+        </div>
+        <button class="bottom__clear">Clear Completed</button>
+      </div>
+      <div class="bottom__filters">
+        <label class="bottom__filter">
+          <input type="radio" name="filter" id="filter-all" checked />
+          <span class="bottom__filter-label">All</span>
+        </label>
+        <label class="bottom__filter">
+          <input type="radio" name="filter" id="filter-active" />
+          <span class="bottom__filter-label">Active</span>
+        </label>
+        <label class="bottom__filter">
+          <input type="radio" name="filter" id="filter-completed" />
+          <span class="bottom__filter-label">Completed</span>
+        </label>
+      </div>
+      <div class="hint">
+        <p class="hint__text">Drag and drop to reorder list</p>
+      </div>
+    </main>
+    <script src="./index.js" type="module"></script>
+  </body>
+</html>
